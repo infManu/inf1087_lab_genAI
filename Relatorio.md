@@ -17,7 +17,7 @@
 - prompt: "Escreva um programa que leia um vetor de n inteiros e o inverta (o primeiro elemento passa a ser o último, e assim por diante), sem usar um segundo vetor — troque os elementos diretamente dentro do próprio vetor original."
 código gerado:
 
-```
+```c
 #include <stdio.h>
 
 int main() {
@@ -57,7 +57,7 @@ segundo prompt: "Escreva um programa que leia um vetor de n inteiros e o inverta
 
 segundo código:
 
-``` 
+```python
 def inverter_vetor(vetor: list[int]) -> None:
     """
     Inverte os elementos de uma lista de inteiros in-place.
