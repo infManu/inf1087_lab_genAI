@@ -17,6 +17,7 @@
 - prompt: "Escreva um programa que leia um vetor de n inteiros e o inverta (o primeiro elemento passa a ser o último, e assim por diante), sem usar um segundo vetor — troque os elementos diretamente dentro do próprio vetor original."
 código gerado:
 
+``
 #include <stdio.h>
 
 int main() {
@@ -46,7 +47,7 @@ int main() {
     printf("\n");
 
     return 0;
-}
+    }``
 
 - no código, cria-se 3 variáveis inteiras: n (tamanho do vetor), i (para usar nos for) e uma variável auxiliar. ele lê o vetor até n do usuário, sem nenhuma impressão na tela, depois inverte o vetor em mais um for, colocando o valor do vetor na posição i como auxiliar, para guardá-la, depois troca o valor da posição vetor[i] por vetor[n -1 - i], e depois desse ultimo coloca o valor que estava na auxiliar. depois, imprime tudo na tela.
  - achei um código simples, eu teria específicado o que está sendo lido, usando printf, e há alguns pontos desnecessários, como o último "\n". mas o código está bom para o exercício.
@@ -54,7 +55,7 @@ int main() {
 segundo prompt: "Escreva um programa que leia um vetor de n inteiros e o inverta (o primeiro elemento passa a ser o último, e assim por diante), sem usar um segundo vetor — troque os elementos diretamente dentro do próprio vetor original. Faça em python, pra um programador sênior, com comentários ao longo do código."
 
 segundo código:
-
+``
 def inverter_vetor(vetor: list[int]) -> None:
     """
     Inverte os elementos de uma lista de inteiros in-place.
@@ -101,7 +102,7 @@ inverter_vetor(vetor)
 
 # Exibe o vetor invertido.
 print(*vetor)
-
+``
 
 - as duas respostas foram bem semelhantes, mas, na segunda, o código está muito mais fácil de entender. Foi fiel ao meu comando, e compreendi o código proposto pela IA. O primeiro eu já tinha feito como exercício, então entendi melhor, e consegui testá-lo no vscode com 3, 1, 2, 3 como entradas. No do python, consegui testá-lo no vscode também, com as mesmas entradas (3, 1 2 3), e a saída foi a mesma do código em C.
 
