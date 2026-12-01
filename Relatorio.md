@@ -5,7 +5,7 @@
 - IA: Chat GPT
 - data de uso: 01/12/2026
 - versão gratuita
-- https://chatgpt.com/share/6b0ebf30-5bc4-83e9-a6c0-f9ad0ed999b7?ogimg=plain
+- https://chatgpt.com/share/6b0ec3a1-1a58-83e9-9d13-37e19a14b378?ogimg=plain
 
 ## parte 2
 1. pergunta: "Explique o que é criptografia na computação"
@@ -103,5 +103,5 @@ inverter_vetor(vetor)
 print(*vetor)
 
 
-- as duas respostas foram bem semelhantes, mas, na segunda, o código está muito mais fácil de entender. Foi fiel ao meu comando, e compreendi o código proposto pela IA. O primeiro eu já tinha feito como exercício, então entendi melhor, no segundo, como eu não conheço muito pyhton, tentei entender a lógica e parece estar correta.
+- as duas respostas foram bem semelhantes, mas, na segunda, o código está muito mais fácil de entender. Foi fiel ao meu comando, e compreendi o código proposto pela IA. O primeiro eu já tinha feito como exercício, então entendi melhor, e consegui testá-lo no vscode com 3, 1, 2, 3 como entradas. No do python, consegui testá-lo no vscode também, com as mesmas entradas (3, 1 2 3), e a saída foi a mesma do código em C.
 
